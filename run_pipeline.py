@@ -41,5 +41,5 @@ def main():
     print("\nAnalytics pipeline completed successfully.")
 
 
-if name == "main":
+if name == "__main__":
     main()
