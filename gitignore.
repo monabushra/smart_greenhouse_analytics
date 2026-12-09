@@ -1,0 +1,10 @@
+pycache/
+*.pyc
+.venv/
+venv/
+.env
+
+data/raw/*.csv
+data/processed/*.csv
+reports/*.csv
+reports/figures/*.png
