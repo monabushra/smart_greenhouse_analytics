@@ -57,7 +57,7 @@ def create_visualizations(df, correlation):
     print(f"Visualizations saved in: {FIGURES_DIR}")
 
 
-if name == "__main__":
+if __name__ == "__main__":
     import pandas as pd
 
     data = pd.read_csv("data/processed/cleaned_sensor_data.csv")
