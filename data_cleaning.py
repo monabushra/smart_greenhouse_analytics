@@ -66,6 +66,6 @@ def clean_sensor_data(df):
     return data
 
 
-if name == "main":
+if name == "__main__":
     raw_data = pd.read_csv(RAW_FILE)
     clean_sensor_data(raw_data)
