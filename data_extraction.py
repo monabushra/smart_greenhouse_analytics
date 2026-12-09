@@ -63,7 +63,7 @@ def extract_sensor_data(start_time, end_time, source="simulation"):
     return df
 
 
-if name == "__main__":
+if __name__ == "__main__":
     end = datetime.now(timezone.utc)
     start = end - timedelta(days=7)
 
