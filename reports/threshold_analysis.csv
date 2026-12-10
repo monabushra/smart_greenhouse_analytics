@@ -1,0 +1,7 @@
+condition,number_of_readings
+temperature_below_min,0
+temperature_above_max,28
+humidity_below_min,0
+humidity_above_max,0
+soil_moisture_below_min,79
+light_intensity_below_min,1973

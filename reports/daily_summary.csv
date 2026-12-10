@@ -1,0 +1,5 @@
+,temperature,temperature,temperature,humidity,humidity,humidity,soil_moisture,soil_moisture,soil_moisture,light_intensity,light_intensity,light_intensity
+,mean,min,max,mean,min,max,mean,min,max,mean,min,max
+date,,,,,,,,,,,,
+2026-12-09,27.631502645502646,24.73,30.12,64.20159788359788,53.88,71.29,39.7810582010582,34.87,60.0,52.07210582010582,26.27,95.29
+2026-12-10,27.422157604955267,24.38,30.08,65.71464556090847,56.74,71.02,37.8415588437715,34.8,41.09,50.286218169304874,29.27,95.27
